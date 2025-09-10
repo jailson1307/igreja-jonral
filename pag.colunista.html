@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="./pag.colunista.css">
+    <link rel="stylesheet" href="./Loanding/Loanding.css">
+
+    <title>Document</title>
+</head>
+<body>
+                        <!-- Loanding-->
+
+        <div class="preloader" id="preloader">
+           
+            <div class="loader" id="loader"></div>
+
+        </div>
+
+        <header>
+            
+            <div id="header"></div>
+
+            <script>
+                async function loadPart(id, file) {
+                const res = await fetch(file);
+                const html = await res.text();
+                document.getElementById(id).innerHTML = html;
+            }
+            // volta uma pasta com "../"
+                loadPart("header", "haader,footer-principal/header.html");
+                loadPart("footer", "haader,footer-principal/footer.html");
+            </script>
+        </header>
+
+
+    <main>
+        <div class="colunista-do-mes">
+                <h1>COLUNISTA DO MÊS</h1>
+                <h2>Colunista escolhitos para fala em nome do Reino</h2>
+        </div>
+
+        <section class="colunistas">
+            <div class="todoscolunistas">
+                <div class="card-colunistas">
+                    <div class="image">
+                        <img src="./Colunistas/bispo-rodrigo-carvalho.png" alt="">
+                    </div>
+                    <div class="textos">
+                    <h1>Bispo Rodrigo de Carvalho</h1>
+                    <h2>Coluna: cultura do reino</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                        fugit, distinctio accusamus.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                    </p>
+                    </div>
+                </div>
+                
+                
+                
+                <div class="card-colunistas">
+                    <div class="image">
+                        <img src="./Colunistas/bispo-gilberto-gomes.png" alt="">
+                    </div>
+                    <div class="textos">
+                    <h1>Bispo Gilberto Gomes</h1>
+                    <h2>Coluna: Fé e justiça</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                        fugit, distinctio accusamus.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                    </p>
+                    </div>
+                </div>
+                
+                
+                
+                <div class="card-colunistas">
+                    <div class="image">
+                        <img src="./Colunistas/bispo-dom-luiz.png" alt="">
+                    </div>
+                    <div class="textos">
+                    <h1>Bispo Dom Luiz de Carvalho</h1>
+                    <h2>Coluna: Submissão à autoridade</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                        fugit, distinctio accusamus.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                    </p>
+                    </div>
+                </div>
+                
+                
+                
+                <div class="card-colunistas">
+                    <div class="image">
+                        <img src="./Colunistas/bispo-welligton.png" alt="">
+                    </div>
+                    <div class="textos">
+                    <h1>Bispo Welligton Ribeiro</h1>
+                    <h2>Coluna: Rio sagrado</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                        fugit, distinctio accusamus.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                    </p>
+                    </div>
+                </div>
+                
+                
+                
+                <div class="card-colunistas">
+                    <div class="image">
+                        <img src="./Colunistas/lucas.png" alt="">
+                    </div>
+                    <div class="textos">
+                    <h1>Missionário Lucas Gomes</h1>
+                    <h2>Coluna: O que e o jaee para mim</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                        fugit, distinctio accusamus.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Eaque, doloribus laboriosam. Magni maiores qui laboriosam 
+                        omnis, reiciendis ducimus perspiciatis doloremque? Optio
+                        aliquid cupiditate perferendis rerum soluta accusantium 
+                        fugit, distinctio accusamus.
+                    </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div id="footer"></div>
+    </footer>
+
+
+
+    <script src="./Loanding/Loanding.js"></script>
+
+</body>
+</html>
